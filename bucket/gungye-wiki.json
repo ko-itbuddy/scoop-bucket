@@ -1,0 +1,26 @@
+{
+    "version": "0.10.0",
+    "description": "Knowledge base with checked sources",
+    "homepage": "https://github.com/ko-itbuddy/gungye-wiki",
+    "license": "Elastic-2.0",
+    "depends": [
+        "git",
+        "uv"
+    ],
+    "url": "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.0/gungye-wiki-0.10.0.tar.gz",
+    "hash": "PLACEHOLDER_SHA256",
+    "extract_dir": "gungye-wiki-0.10.0",
+    "bin": [
+        ["scripts\\gye.cmd", "gye"]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v$version/gungye-wiki-$version.tar.gz",
+        "extract_dir": "gungye-wiki-$version",
+        "hash": {
+            "mode": "extract",
+            "url": "$baseurl/SHA256SUMS",
+            "regex": "(?m)^$sha256[ \\t]+\\*?(?:\\./)?$basename\\r?$"
+        }
+    }
+}
