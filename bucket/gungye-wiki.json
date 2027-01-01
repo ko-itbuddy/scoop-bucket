@@ -8,7 +8,7 @@
         "uv"
     ],
     "url": "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.0/gungye-wiki-0.10.0.tar.gz",
-    "hash": "PLACEHOLDER_SHA256",
+    "hash": "8acea02f24a0b62c0c7eb6070addbb14e93b13c6d095c1f36f67afc025ceab5b",
     "extract_dir": "gungye-wiki-0.10.0",
     "bin": [
         ["scripts\\gye.cmd", "gye"]
