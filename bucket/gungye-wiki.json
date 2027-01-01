@@ -1,5 +1,5 @@
 {
-    "version": "0.10.0",
+    "version": "0.10.1",
     "description": "Knowledge base with checked sources",
     "homepage": "https://github.com/ko-itbuddy/gungye-wiki",
     "license": "Elastic-2.0",
@@ -7,9 +7,9 @@
         "git",
         "uv"
     ],
-    "url": "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.0/gungye-wiki-0.10.0.tar.gz",
-    "hash": "8acea02f24a0b62c0c7eb6070addbb14e93b13c6d095c1f36f67afc025ceab5b",
-    "extract_dir": "gungye-wiki-0.10.0",
+    "url": "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.1/gungye-wiki-0.10.1.tar.gz",
+    "hash": "55da1ab558fe112278d8d8c1c95f2caa878ca6adfcd845b7f77d1dcd6a59b047",
+    "extract_dir": "gungye-wiki-0.10.1",
     "bin": [
         ["scripts\\gye.cmd", "gye"]
     ],
